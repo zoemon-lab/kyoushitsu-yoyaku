@@ -1,0 +1,27 @@
+{
+  "name": "キョウシツヨヤク｜特別教室・体育館・PC室の予約表",
+  "short_name": "キョウシツヨヤク",
+  "description": "部屋：名前・色・定員・メモ（鍵・注意）。時間：朝・1〜6校時・放課後（名前は変えられる）。予約：マスをタップ→先生・クラス・用途→1回だけ／毎週（期間つき）。表の見方：部屋ごとの1週間（曜日×時間）か、1日の全部屋（部屋×時間）を切りかえ。",
+  "id": "/kyoushitsu-yoyaku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
